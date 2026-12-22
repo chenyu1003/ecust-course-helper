@@ -1,6 +1,6 @@
 # 华东理工大学选课捡漏助手（强智教务 · Chrome 联动版）
 
-专为 **华东理工大学（`https://inquiry.ecust.edu.cn/jsxsd/`）强智教务系统** 打造的 Windows 桌面蹲课捡漏工具，直接调用你电脑上已安装的 **Google Chrome** 浏览器。
+专为 **华东理工大学（`https://inquiry.ecust.edu.cn/jsxsd/`）强智教务系统** 打造的 Windows 桌面蹲课捡漏工具，直接调用你电脑上已安装的 **Google Chrome** 浏览器，其他抢课可能也可使用。
 
 ## 核心特点
 
